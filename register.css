@@ -1,0 +1,156 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.register-container{
+    width: 100%;
+    max-width: 400px;
+    height: 630px;
+    background-color: white;
+    padding: 20px 25px;
+    border-radius: 5px;
+}
+.welcome h2{
+    text-align: center;
+    margin-bottom: 4px;
+}
+.welcome p{
+    text-align: center;
+    margin-bottom: 10px;
+}
+hr{
+    width: 100%;
+    padding: 0;
+}
+.reg-inputs{
+    display: flex;
+    gap: 10px;
+}
+
+.reg-inputs input{
+    width: 100%;
+    padding: 9px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+.reg-inputs-2 input{
+    width: 100%;
+    padding: 9px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+.label{
+    color: gray;
+}
+.gender-input{
+    margin-top: -10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.gender-options {
+  display: flex;
+  gap: 25px;
+  margin-top: 8px;
+}
+
+.gender-options input[type="radio"] {
+  width: 18px; 
+  height: 18px;
+  accent-color: #808000;
+}
+
+.gender-options label {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px; 
+}
+
+.reg-btn{
+    margin-top: 20px;
+}
+.reg-btn button{
+    width: 100%;
+    padding: 9px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    font-size: 16px;
+    background-color: #808000;
+    color: white;
+}
+.reg-btn button:hover{
+     background-color: #a7a70a;
+
+}
+
+.or{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.or h4{
+    margin-top: 9px;
+    color: gray;
+}
+
+.apple-google div img{
+    height: 25px;
+}
+
+.apple{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border: 2px solid gray;
+    margin-top: 10px;
+    padding: 10px;
+    background-color:#b6aeae;
+    border-radius: 5px;
+    
+}
+.google{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border: 2px solid gray;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #b6aeae;
+    border-radius: 5px;
+    
+}
+
+.end{
+    color: gray;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+
+}
+.login a{
+    color: rgb(42, 42, 225);
+    text-decoration: none;
+}
+
+
+@media screen and (max-width: 767px){
+    .register-container{
+        max-width: 290px;
+    }
+
+}

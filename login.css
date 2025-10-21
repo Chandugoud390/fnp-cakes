@@ -1,0 +1,90 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+.login-container{
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    background-color: white;
+    padding: 50px 40px;
+    border-radius: 5px;
+}
+.welcome{
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.welcome img{
+    height: 60px;
+}
+
+
+.login-inputs input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 2px solid gray;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.login .forget{
+    display: flex;
+    flex-direction: column;
+}
+
+.forget a{
+    text-decoration: none;
+    text-align: end;
+    color: rgb(42, 42, 225);
+    font-size: 14px;
+    align-items: end;
+}
+.login button{
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #808000;
+    color: white;
+    border: 1px solid #808000;
+    font-weight: bold;
+    
+}
+.login input{
+    margin-left: 10px;
+    margin-top: 5px;
+    
+}
+
+.end{
+    color: gray;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+
+}
+.register{
+    color: rgb(42, 42, 225);
+    text-decoration: none;
+}
+
+
+@media screen and (max-width: 767px){
+    .login-container{
+        max-width: 290px;
+    }
+
+}
+
